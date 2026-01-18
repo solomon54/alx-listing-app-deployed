@@ -1,12 +1,9 @@
-````markdown
 # ALX Listing App 🏠
-
-<img src="public/hero.png">
 
 A modern **property listing platform** built with **Next.js** (Pages Router), TypeScript, Tailwind CSS and a mock API structure.  
 This project serves as an academic/portfolio demonstration of building a full-featured real estate browsing & booking application.
 
-![Hero Preview](public/images/image_hero.png)
+![Hero Preview](./public/hero.png)
 
 ## ✨ Features
 
@@ -53,7 +50,6 @@ This project serves as an academic/portfolio demonstration of building a full-fe
 ├── styles/                   # Global styles
 └── ... (config files)
 ```
-````
 
 ## 🚀 Getting Started
 
@@ -110,14 +106,16 @@ npm run lint -- --fix
 
 ### Property Detail Page
 
-<img src="public/images/List 3.png">
-<img src="public/images/List 14.png">
-<img src="public/images/List 7.png">
+### Property Detail Examples
+
+![Listings](./public/images/List%203.png)  
+![Alternative view](./public/images/List%2014.png)
+![Alternative view](./public/images/List%207.png)
 
 ### Booking Flow
 
-<img src="public/booking-1.png">
-<img src="public/booking-2.png">
+![Detail 1](./public/booking-1.png)
+![Detail 2](./public/booking-2.png)
 
 ## 🔮 Future Improvements
 
@@ -156,7 +154,3 @@ Feel free to use it for learning and inspiration.
 ---
 
 Built with 💖 in Addis Ababa, Ethiopia • January 2026
-
-```
-
-```
