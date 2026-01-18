@@ -23,7 +23,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
         </div>
 
         <div className="p-4 flex flex-col grow">
-          <h3 className="font-semibold text-lg line-clamp-2">
+          <h3 className="font-semibold text-gray-800 text-lg line-clamp-2">
             {property.name}
           </h3>
 

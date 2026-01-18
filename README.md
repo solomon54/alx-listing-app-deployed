@@ -1,7 +1,7 @@
-Here's a **robust, professional, and well-structured README.md** suitable for your **ALX Listing App** project (Next.js real estate/property listing application).
-
 ````markdown
 # ALX Listing App 🏠
+
+<img src="public/hero.png">
 
 A modern **property listing platform** built with **Next.js** (Pages Router), TypeScript, Tailwind CSS and a mock API structure.  
 This project serves as an academic/portfolio demonstration of building a full-featured real estate browsing & booking application.
@@ -155,7 +155,7 @@ Feel free to use it for learning and inspiration.
 
 ---
 
-Built with ❤️ in Addis Ababa, Ethiopia • January 2026
+Built with 💖 in Addis Ababa, Ethiopia • January 2026
 
 ```
 
